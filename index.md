@@ -35,6 +35,10 @@ layout: default
 ## News
 
 <ul class="news-list">
+  <li><span class="news-date">Nov 2026</span><span>Our paper "Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models" has been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (13.2% overall acceptance rate).</span></li>
+  <li><span class="news-date">Sep 2026</span><span>Our paper "Structured Clinical Memory for Safety-Consistent Diagnosis and Recommendation Generation in Long Medical Dialogues" has been accepted to <a href="https://www3.cs.stonybrook.edu/~bibm2026/">IEEE BIBM 2026</a>.</span></li>
+  <li><span class="news-date">Sep 2026</span><span>Our paper "Skin-Deep: A Geometric Diagnostic for Alignment Fragility in Large Language Model Representations" has been accepted to <a href="https://aclanthology.org/2026.findings-aacl.191/">AACL-IJCNLP 2026 (Findings)</a>.</span></li>
+  <li><span class="news-date">Aug 2026</span><span>Our paper "RL from Teacher-Model Refinement: Gradual Imitation Learning for Machine Translation" has been accepted to <a href="https://aclanthology.org/2026.findings-emnlp.591/">EMNLP 2026 (Findings)</a>.</span></li>
   <li><span class="news-date">May 2024</span><span>I have joined <a href="https://zoom.us/">Zoom</a> as an AI Research Scientist!</span></li>
   <li><span class="news-date">Mar 2024</span><span>Our paper "Tree-of-Question: Structured Retrieval Framework for Korean Question Answering Systems" has been accepted to <a href="https://2024.naacl.org/">NAACL 2024, Industry Track</a>.</span></li>
   <li><span class="news-date">Jan 2024</span><span>Our paper "Ask, Assess, and Refine: Rectifying Factual Consistency and Hallucination in LLMs with Metric-Guided Feedback Learning" has been accepted to <a href="https://2024.eacl.org/">EACL 2024</a>.</span></li>
@@ -50,6 +54,14 @@ layout: default
 </ul>
 
 ## International Publications
+
+<p class="year-label">2027</p>
+
+<div class="pub">
+  <p class="pub-title">Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models</p>
+  <p class="pub-authors">Jungseob Lee, Seungyoon Lee, <strong>Dongyub Jude Lee</strong>, Suhyune Son, Sungbin Han, Sugyeong Eo, Heuiseok Lim</p>
+  <p class="pub-venue"><a href="https://arxiv.org/abs/2607.14552">AAAI 2027</a></p>
+</div>
 
 <p class="year-label">2026</p>
 
